@@ -685,6 +685,16 @@ a:active {
   color: #66c0ff !important; /* 蓝色星星 */
 }
 
+.intro-bio {
+  text-align: justify;
+}
+
+@media (min-width: 901px) {
+  .intro-bio {
+    text-align-last: justify;
+  }
+}
+
 @media (max-width: 900px) {
   body {
     padding: 0 8px;
